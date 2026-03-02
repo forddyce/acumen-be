@@ -1,0 +1,222 @@
+[
+  {
+    "customer_id": "1",
+    "first_name": "Tracy",
+    "last_name": "O' Driscoll",
+    "email": "todriscoll0@virginia.edu",
+    "phone": "782-590-1976",
+    "address": "6381 Menomonie Hill",
+    "date_of_birth": "2006-08-17",
+    "account_balance": 22.06,
+    "created_at": "2002-07-12T00:00:00Z"
+  },
+  {
+    "customer_id": "2",
+    "first_name": "Merrily",
+    "last_name": "Glaysher",
+    "email": "mglaysher1@wsj.com",
+    "phone": "383-895-0799",
+    "address": "8 Monument Circle",
+    "date_of_birth": "1999-02-17",
+    "account_balance": 25.32,
+    "created_at": "2009-04-30T00:00:00Z"
+  },
+  {
+    "customer_id": "3",
+    "first_name": "Jasmine",
+    "last_name": "Latimer",
+    "email": "jlatimer2@hatena.ne.jp",
+    "phone": "171-876-8988",
+    "address": "676 Village Green Crossing",
+    "date_of_birth": "1992-08-27",
+    "account_balance": 25.89,
+    "created_at": "1993-12-25T00:00:00Z"
+  },
+  {
+    "customer_id": "4",
+    "first_name": "Pepillo",
+    "last_name": "Kitchener",
+    "email": "pkitchener3@devhub.com",
+    "phone": "529-730-0431",
+    "address": "5824 Dahle Trail",
+    "date_of_birth": "2006-05-09",
+    "account_balance": 36.87,
+    "created_at": "1994-03-21T00:00:00Z"
+  },
+  {
+    "customer_id": "5",
+    "first_name": "Cammi",
+    "last_name": "Pembry",
+    "email": "cpembry4@walmart.com",
+    "phone": "324-838-9363",
+    "address": "61326 Derek Lane",
+    "date_of_birth": "2000-02-22",
+    "account_balance": 45.77,
+    "created_at": "2004-12-27T00:00:00Z"
+  },
+  {
+    "customer_id": "6",
+    "first_name": "Lenette",
+    "last_name": "Durrett",
+    "email": "ldurrett5@barnesandnoble.com",
+    "phone": "705-759-5912",
+    "address": "521 Charing Cross Center",
+    "date_of_birth": "2005-02-04",
+    "account_balance": 37.14,
+    "created_at": "1994-03-01T00:00:00Z"
+  },
+  {
+    "customer_id": "7",
+    "first_name": "Lisa",
+    "last_name": "Hodcroft",
+    "email": "lhodcroft6@yahoo.co.jp",
+    "phone": "584-544-7087",
+    "address": "10317 Lakewood Hill",
+    "date_of_birth": "2009-10-09",
+    "account_balance": 31.79,
+    "created_at": "1999-02-04T00:00:00Z"
+  },
+  {
+    "customer_id": "8",
+    "first_name": "Jackson",
+    "last_name": "Millery",
+    "email": "jmillery7@xing.com",
+    "phone": "201-674-5988",
+    "address": "39 Lawn Pass",
+    "date_of_birth": "2009-10-20",
+    "account_balance": 9.64,
+    "created_at": "2001-11-17T00:00:00Z"
+  },
+  {
+    "customer_id": "9",
+    "first_name": "Chastity",
+    "last_name": "Girodier",
+    "email": "cgirodier8@theglobeandmail.com",
+    "phone": "938-266-7311",
+    "address": "66 Sauthoff Parkway",
+    "date_of_birth": "2003-02-06",
+    "account_balance": 15.32,
+    "created_at": "2003-08-01T00:00:00Z"
+  },
+  {
+    "customer_id": "10",
+    "first_name": "Scottie",
+    "last_name": "Criag",
+    "email": "scriag9@infoseek.co.jp",
+    "phone": "289-264-0444",
+    "address": "225 Montana Road",
+    "date_of_birth": "1998-12-07",
+    "account_balance": 99.48,
+    "created_at": "1996-06-23T00:00:00Z"
+  },
+  {
+    "customer_id": "11",
+    "first_name": "Madeleine",
+    "last_name": "Jory",
+    "email": "mjorya@princeton.edu",
+    "phone": "396-364-3220",
+    "address": "58 Crowley Court",
+    "date_of_birth": "1997-11-08",
+    "account_balance": 5.78,
+    "created_at": "2007-08-19T00:00:00Z"
+  },
+  {
+    "customer_id": "12",
+    "first_name": "Isidore",
+    "last_name": "Spaduzza",
+    "email": "ispaduzzab@hp.com",
+    "phone": "489-759-9091",
+    "address": "9 Briar Crest Avenue",
+    "date_of_birth": "2006-01-30",
+    "account_balance": 86.09,
+    "created_at": "2007-12-17T00:00:00Z"
+  },
+  {
+    "customer_id": "13",
+    "first_name": "Jasmina",
+    "last_name": "Chettoe",
+    "email": "jchettoec@example.com",
+    "phone": "161-769-1548",
+    "address": "1290 Rowland Parkway",
+    "date_of_birth": "1996-10-08",
+    "account_balance": 30.28,
+    "created_at": "1993-05-01T00:00:00Z"
+  },
+  {
+    "customer_id": "14",
+    "first_name": "Karney",
+    "last_name": "McAless",
+    "email": "kmcalessd@adobe.com",
+    "phone": "504-761-9755",
+    "address": "87430 Hooker Terrace",
+    "date_of_birth": "1994-12-04",
+    "account_balance": 89.43,
+    "created_at": "1995-06-16T00:00:00Z"
+  },
+  {
+    "customer_id": "15",
+    "first_name": "Leone",
+    "last_name": "Hulk",
+    "email": "lhulke@state.gov",
+    "phone": "663-107-8827",
+    "address": "1227 Lillian Terrace",
+    "date_of_birth": "1998-04-24",
+    "account_balance": 95.25,
+    "created_at": "2002-07-13T00:00:00Z"
+  },
+  {
+    "customer_id": "16",
+    "first_name": "Esma",
+    "last_name": "Lynde",
+    "email": "elyndef@infoseek.co.jp",
+    "phone": "649-205-9732",
+    "address": "3785 Prairieview Point",
+    "date_of_birth": "2008-05-02",
+    "account_balance": 18.46,
+    "created_at": "2005-06-18T00:00:00Z"
+  },
+  {
+    "customer_id": "17",
+    "first_name": "Jeffrey",
+    "last_name": "Arntzen",
+    "email": "jarntzeng@deliciousdays.com",
+    "phone": "766-152-7004",
+    "address": "7729 Continental Street",
+    "date_of_birth": "1999-10-31",
+    "account_balance": 92.83,
+    "created_at": "1994-10-16T00:00:00Z"
+  },
+  {
+    "customer_id": "18",
+    "first_name": "Jorry",
+    "last_name": "Mateescu",
+    "email": "jmateescuh@mozilla.com",
+    "phone": "657-579-4047",
+    "address": "65 Wayridge Avenue",
+    "date_of_birth": "1996-06-16",
+    "account_balance": 77.14,
+    "created_at": "2009-08-13T00:00:00Z"
+  },
+  {
+    "customer_id": "19",
+    "first_name": "Yul",
+    "last_name": "Smeed",
+    "email": "ysmeedi@vinaora.com",
+    "phone": "502-612-9701",
+    "address": "376 Oneill Trail",
+    "date_of_birth": "1994-05-28",
+    "account_balance": 9.06,
+    "created_at": "2006-09-18T00:00:00Z"
+  },
+  {
+    "customer_id": "20",
+    "first_name": "Opaline",
+    "last_name": "Paulou",
+    "email": "opaulouj@globo.com",
+    "phone": "507-527-9237",
+    "address": "0 Sugar Avenue",
+    "date_of_birth": "2003-01-09",
+    "account_balance": 2.14,
+    "created_at": "2006-06-15T00:00:00Z"
+  }
+]
